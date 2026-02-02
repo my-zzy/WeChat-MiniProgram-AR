@@ -1,0 +1,8 @@
+/**index.wxss**/
+.marginTop10{
+    margin-top:10px;
+}
+
+.weui-panel:first-child{
+    margin-top: 10px;
+}

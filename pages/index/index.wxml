@@ -1,0 +1,20 @@
+<view class="page">
+    <view class="page__bd">
+        <view class="weui-flex">
+            <!-- Image Tracker -->
+            <view class="weui-panel weui-flex__item">
+                <view class="weui-panel__hd">AR图像跟踪</view>
+                <view class="weui-panel__bd">
+                    <view class="weui-media-box weui-media-box_text">
+                        <view class="weui-media-box__desc">用一张图像，检测平面图像的姿态，在图像上显示3D机器人模型。</view>
+                        <view class="weui-media-box__info">
+                            <navigator url="/package_image_tracker/pages/camera/camera" class="marginTop10">
+                                <button class="weui-btn" type="primary">开始体验</button>
+                            </navigator>
+                        </view>
+                    </view>
+                </view>
+            </view>
+        </view>
+    </view>
+</view>
